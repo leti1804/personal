@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Meet Letícia Cristina Cardoso, a Brazilian biomedical professional, esthetics professional, and MBA student pursuing a career in medical laboratory science.">
+<title>Letícia Cristina Cardoso | Personal Portfolio</title>
+<style>
+:root{--paper:#f8f6f1;--white:#fff;--ink:#262b28;--muted:#5d655f;--green:#25483e;--gold:#a57c48;--line:#dedbd1;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 40px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{text-decoration:none;font-family:var(--serif);font-size:1.35rem;font-weight:bold;letter-spacing:-.025em;color:var(--green)}
+nav{display:flex;gap:26px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.85rem;font-weight:600;color:var(--muted)}
+nav a:hover{color:var(--green);text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:1.5fr .85fr;align-items:center;gap:70px;padding-top:100px;padding-bottom:94px}
+.eyebrow{font-size:.73rem;letter-spacing:.18em;text-transform:uppercase;font-weight:bold;color:var(--gold);margin:0 0 22px}
+h1,h2,h3,p{margin-top:0}
+h1{font:normal clamp(3rem,6.4vw,5.35rem)/1.03 var(--serif);letter-spacing:-.055em;color:var(--green);margin-bottom:24px}
+.hero .role{font-weight:600;font-size:1.04rem;color:var(--ink);line-height:1.6;margin-bottom:18px}
+.hero .intro{max-width:580px;color:var(--muted);font-size:1.04rem;margin-bottom:30px}
+.button{display:inline-block;text-decoration:none;background:var(--green);color:white;padding:13px 23px;font-weight:600;font-size:.92rem;border:1px solid var(--green);transition:background .2s}
+.button:hover{background:#356456}
+.monogram{min-height:350px;background:var(--green);display:grid;place-items:center;position:relative;overflow:hidden}
+.monogram:before{content:"";position:absolute;inset:20px;border:1px solid #c7b38e60}
+.monogram:after{content:"";position:absolute;inset:34px;border:1px solid #c7b38e35}
+.initials{font-family:var(--serif);font-size:clamp(5rem,11vw,8.5rem);font-weight:normal;color:#e9dfcd;letter-spacing:-.09em;padding-right:.09em;z-index:1}
+.section{padding:75px 0;border-top:1px solid var(--line);scroll-margin-top:22px}
+h2{font:normal clamp(2.1rem,4vw,3.1rem)/1.12 var(--serif);letter-spacing:-.035em;color:var(--green);margin-bottom:24px}
+h3{line-height:1.35;font-size:1.18rem;margin-bottom:10px}
+.section-lead{font-size:1.08rem;color:var(--muted);max-width:720px}
+.about{display:grid;grid-template-columns:1fr 1.85fr;gap:60px}
+.about p{margin-bottom:16px;color:var(--muted)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{padding:28px;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--gold)}
+.card p{margin-bottom:0;color:var(--muted);font-size:.95rem}
+.meta{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:#89663d;font-weight:bold;margin-bottom:12px}
+.experience{display:grid;grid-template-columns:1fr 1.45fr;gap:45px;padding:26px 0;border-bottom:1px solid var(--line)}
+.experience:last-child{border-bottom:0;padding-bottom:0}
+.experience h3{margin:0 0 6px}
+.company{color:#89663d;font-size:.87rem;font-weight:600;margin:0}
+.experience p:not(.company){color:var(--muted);margin:0}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skills .card{border-top:1px solid var(--line);padding:24px}
+.skills ul{padding-left:18px;margin:0;color:var(--muted);font-size:.95rem}
+.skills li{margin:5px 0}
+.dark{background:var(--green);color:#f5f0e7;padding:78px 0}
+.dark .wrap{display:grid;grid-template-columns:1fr 1fr;gap:65px}
+.dark h2{color:#fff}
+.dark p{color:#e0e8e2;margin-bottom:12px}
+.dark .eyebrow{color:#d8ba8c}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.84rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px}
+footer p{margin:0}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media(max-width:800px){
+.wrap{padding:0 25px}header .wrap{padding-top:20px;padding-bottom:20px;align-items:flex-start;flex-direction:column;gap:14px}nav{gap:13px 20px}.hero{grid-template-columns:1fr;gap:34px;padding-top:56px;padding-bottom:54px}.monogram{min-height:220px}.initials{font-size:6.1rem}.section{padding:54px 0}.about,.experience,.dark .wrap{grid-template-columns:1fr;gap:18px}.skills{grid-template-columns:1fr 1fr}.dark{padding:54px 0}.dark .wrap{gap:36px}}
+@media(max-width:480px){.wrap{padding:0 20px}.two-col,.skills{grid-template-columns:1fr}.card{padding:23px}footer .wrap{flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<header>
+<div class="wrap">
+<a class="brand" href="#top" aria-label="Letícia Cristina Cardoso, home">Letícia Cardoso</a>
+<nav aria-label="Main navigation">
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#goals">Goals</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="hero-title">
+<div>
+<p class="eyebrow">Personal &amp; professional portfolio</p>
+<h1 id="hero-title">Letícia Cristina<br>Cardoso</h1>
+<p class="role">Biomedical Professional · MBA Student · Esthetics Professional</p>
+<p class="intro">Combining science, beauty, business, and compassion to make a positive impact in people's lives.</p>
+<a class="button" href="#about">Discover my journey</a>
+</div>
+<div class="monogram" aria-hidden="true"><span class="initials">LC</span></div>
+</section>
+<section id="about" class="section">
+<div class="wrap about">
+<div><p class="eyebrow">About me</p><h2>Driven by purpose and curiosity.</h2></div>
+<div>
+<p>I am a Brazilian professional living in the United States. My academic background in biomedical science and hospital management, together with my experience in healthcare administration and esthetics, has shaped my passion for helping people and continuously learning.</p>
+<p>Moving to a new country has challenged me to grow personally and professionally. While pursuing my MBA, I am developing my business knowledge and preparing for a new chapter in medical laboratory science. I believe every challenge is an opportunity to learn, adapt, and move forward with purpose.</p>
+</div>
+</div>
+</section>
+<section id="education" class="section">
+<div class="wrap">
+<h2>Education</h2>
+<div class="two-col">
+<article class="card"><p class="meta">Brazil</p><h3>Bachelor's Degree in Biomedical Science</h3><p>Scientific foundations in human health, laboratory diagnostics, and biomedical research.</p></article>
+<article class="card"><p class="meta">Brazil</p><h3>Hospital Management</h3><p>Healthcare operations, administration, and the organization of hospital services.</p></article>
+<article class="card"><p class="meta">Massachusetts, USA</p><h3>Esthetics Training</h3><p>Professional education in skin care, esthetics, and client-centered service.</p></article>
+<article class="card"><p class="meta">Oikos University · USA</p><h3>Master of Business Administration</h3><p>Currently pursuing an MBA to strengthen my understanding of business, leadership, and management.</p></article>
+</div>
+</div>
+</section>
+<section id="experience" class="section">
+<div class="wrap">
+<h2>Professional experience</h2>
+<div class="experience"><div><h3>Esthetics Professional</h3><p class="company">Estética Letícia Cristina · Massachusetts</p></div><p>Delivering personalized esthetics services, supporting client well-being, managing appointments, and building professional relationships through attentive care and communication.</p></div>
+<div class="experience"><div><h3>Medical Audit Assistant</h3><p class="company">Unimed Federação de Santa Catarina · Brazil</p></div><p>Supported medical auditing processes, reviewed healthcare documentation, and contributed to the accuracy and organization of administrative information.</p></div>
+<div class="experience"><div><h3>Hospital Administrative Assistant</h3><p class="company">Hospital Dona Helena · Brazil</p></div><p>Worked with consigned medical materials and related fiscal procedures, developing experience in hospital workflows, documentation, and attention to detail.</p></div>
+</div>
+</section>
+<section id="skills" class="section">
+<div class="wrap">
+<h2>Skills &amp; interests</h2>
+<div class="skills">
+<article class="card"><h3>Biomedical science</h3><ul><li>Laboratory science foundations</li><li>Hematology and microbiology</li><li>Clinical chemistry</li><li>Quality and safety awareness</li></ul></article>
+<article class="card"><h3>Healthcare &amp; business</h3><ul><li>Healthcare administration</li><li>Medical documentation</li><li>Client-centered service</li><li>Business management</li></ul></article>
+<article class="card"><h3>Professional strengths</h3><ul><li>Attention to detail</li><li>Adaptability and resilience</li><li>Communication</li><li>Continuous learning</li></ul></article>
+</div>
+</div>
+</section>
+<section id="goals" class="dark">
+<div class="wrap">
+<div><p class="eyebrow">Career goals</p><h2>My next chapter.</h2><p>My goal is to build a career as a Medical Laboratory Scientist in the United States. I am preparing for professional certification and working to strengthen my knowledge of laboratory diagnostics, quality assurance, and patient safety.</p><p>I hope to combine my scientific background with my business education to contribute to high-quality healthcare.</p></div>
+<div><p class="eyebrow">Personal values</p><h2>What guides me.</h2><p>Faith, integrity, compassion, and perseverance guide my decisions. As a professional and a student, I believe that success is not only about achieving goals, but also about serving others responsibly and growing through every experience.</p></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><p>© 2026 Letícia Cristina Cardoso</p><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
